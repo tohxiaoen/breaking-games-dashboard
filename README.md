@@ -1,4 +1,5 @@
 # Breaking Games: Marketing & Cart Abandonment Analytics
+**Data-Privacy notice:** The database schema and sample datasets used in this externship project contain synthetic, non-sensitive data created specifically for architectural demonstration and public portfolio sharing.
 
 SQL analytics project from the Breaking Games data externship (Extern). It turns six disconnected CSV exports into a relational SQLite database, then answers one question: **where should the business spend, and where should it pull back?**
 
